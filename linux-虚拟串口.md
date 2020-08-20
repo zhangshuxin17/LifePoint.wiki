@@ -28,4 +28,5 @@ if __name__ == "__main__":
 		 os.write(master1, data)
 
 
-对于，自由管道都东西，可以了解PTM，PTS 相关知识，可以更加高效
+1. 对于，自由管道都东西，可以了解PTM，PTS 相关知识，可以更加高效
+2. 使用socat 工具  socat -d -d PTY PTY    可以快速建立通道

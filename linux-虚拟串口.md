@@ -26,3 +26,6 @@ if __name__ == "__main__":
                 os.write(master2, data)
             else:
 		 os.write(master1, data)
+
+
+对于，自由管道都东西，可以了解PTM，PTS 相关知识，可以更加高效

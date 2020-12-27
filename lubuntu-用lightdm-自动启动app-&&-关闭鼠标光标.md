@@ -1,20 +1,20 @@
 
 # 1. /etc/lightdm/lightdm.conf.d 下创建  lightdm.conf 文件  内容如下
-[Seat:*]
-user-session=myxclient
-xserver-command=X  -nocursor
+* [Seat:*]
+* user-session=myxclient
+* xserver-command=X  -nocursor
 
 
 # 2. /usr/share/xsessions/ 下 创建 myxclient.desktop  内容如下
-[Desktop Entry]
-Name=myapp
-Comment=myapp
-Exec=/usr/bin/xclock
-Icon=
-Type=Application
+* [Desktop Entry]
+* Name=myapp
+* Comment=myapp
+* Exec=/usr/bin/xclock
+* Icon=
+* Type=Application
 
 
-程序可以自动启动
+* 程序可以自动启动
 
 
 

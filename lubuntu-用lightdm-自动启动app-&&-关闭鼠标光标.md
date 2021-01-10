@@ -38,5 +38,5 @@
 
 * ./WaterLightEquipment
 
-
+# 使用pulusaudio 尽量别使用root 或者 sudo 自启动
 
